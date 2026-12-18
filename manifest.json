@@ -48,39 +48,63 @@
   ],
 
   "content_scripts": [
-    {
-      "matches": ["https://www.youtube.com/*", "https://open.spotify.com/*", "https://*.soundcloud.com/*", "https://music.youtube.com/*", "https://*.epidemicsound.com/*", "https://www.deezer.com/*", "https://play.pretzel.rocks/*"],
-      "js": ["/modules/scanner.js"]
-    },
 
     {
       "matches": ["https://music.youtube.com/*"],
-      "js": ["/scanners/ytmusic.js"]
+      "js": [
+        "/modules/scanner.js",
+        "/scanners/ytmusic.js"
+      ]
     },
+
     {
       "matches": ["https://*.epidemicsound.com/*"],
-      "js": ["/scanners/epidemic.js"]
+      "js": [
+        "/modules/scanner.js",
+        "/scanners/epidemic.js"
+      ]
     },
+
     {
       "matches": ["https://www.youtube.com/*"],
-      "js": ["/scanners/youtube.js"]
+      "js": [
+        "/modules/scanner.js",
+        "/scanners/youtube.js"
+      ]
     },
+
     {
       "matches": ["https://open.spotify.com/*"],
-      "js": ["/scanners/spotify.js"]
+      "js": [
+        "/modules/scanner.js",
+        "/scanners/spotify.js"
+      ]
     },
+
     {
       "matches": ["https://*.soundcloud.com/*"],
-      "js": ["/scanners/soundcloud.js"]
+      "js": [
+        "/modules/scanner.js",
+        "/scanners/soundcloud.js"
+      ]
     },
+
     {
       "matches": ["https://play.pretzel.rocks/*"],
-      "js": ["/scanners/pretzel.js"]
+      "js": [
+        "/modules/scanner.js",
+        "/scanners/pretzel.js"
+      ]
     },
+
     {
       "matches": ["https://www.deezer.com/*"],
-      "js": ["/scanners/deezer.js"]
+      "js": [
+        "/modules/scanner.js",
+        "/scanners/deezer.js"
+      ]
     }
+
   ],
 
   "icons": {
