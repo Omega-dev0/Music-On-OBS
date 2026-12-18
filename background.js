@@ -91,8 +91,15 @@ async function updateScannersList() {
     let newScanners = []
 
     let manifest = chrome.runtime.getManifest();
+
+    let contentScriptMatches = [
+      ...new Set(
+        manifest.content_scripts.flatMap(script => script.matches || [])
+      )
+    ];
+
     let matchingTabs = await chrome.tabs.query({
-        url: manifest.content_scripts[0].matches,
+        url: contentScriptMatches,
     });
 
     for (let tab of matchingTabs) {
